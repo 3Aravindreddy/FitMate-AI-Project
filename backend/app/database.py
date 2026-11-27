@@ -13,11 +13,13 @@ class Base(DeclarativeBase):
 
 
 settings = get_settings()
-connect_args = {"check_same_thread": False} if settings.fitmate_database_url.startswith("sqlite") else {}
+# SQLite needs this local-development option; PostgreSQL must not receive it.
+connect_args = {"check_same_thread": False} if settings.is_sqlite else {}
 
 engine = create_engine(
-    settings.fitmate_database_url,
+    settings.database_url,
     connect_args=connect_args,
+    pool_pre_ping=not settings.is_sqlite,
     future=True,
 )
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine, future=True)
@@ -41,7 +43,7 @@ def init_db() -> None:
 
 
 def _apply_lightweight_migrations() -> None:
-    """Add small backwards-compatible columns for existing local SQLite databases."""
+    """Add small backwards-compatible columns for existing SQLite or PostgreSQL tables."""
     inspector = inspect(engine)
     if "user_profile" not in inspector.get_table_names():
         return

@@ -7,6 +7,9 @@ import sys
 
 import pytest
 from fastapi.testclient import TestClient
+from sqlalchemy import create_engine
+from sqlalchemy.dialects import postgresql
+from sqlalchemy.schema import CreateTable
 
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 if str(BACKEND_DIR) not in sys.path:
@@ -90,6 +93,40 @@ def test_health_endpoint():
     body = resp.json()
     assert body["status"] == "ok"
     assert "safety_disclaimer" in body
+
+
+def test_database_url_normalization_supports_sqlite_and_psycopg_v3():
+    """Local SQLite remains unchanged and standard Supabase URLs select psycopg v3."""
+    sqlite_url = "sqlite:///./fitmate.db"
+    assert Settings(fitmate_database_url=sqlite_url).database_url == sqlite_url
+    assert Settings(fitmate_database_url=sqlite_url).is_sqlite is True
+
+    for raw_url in (
+        "postgres://user:password@db.example.com:5432/postgres",
+        "postgresql://user:password@db.example.com:5432/postgres",
+    ):
+        normalized = Settings(fitmate_database_url=raw_url).database_url
+        assert normalized.startswith("postgresql+psycopg://")
+        postgres_engine = create_engine(normalized)
+        assert postgres_engine.dialect.name == "postgresql"
+        assert postgres_engine.dialect.driver == "psycopg"
+        postgres_engine.dispose()
+
+
+def test_cors_origins_parse_comma_separated_development_and_production_values():
+    """Configured frontend origins retain local support and accept a deployment origin."""
+    origins = Settings(
+        fitmate_cors_origins="http://localhost:5173, https://frontend.example.com ,"
+    ).cors_origins_list
+    assert origins == ["http://localhost:5173", "https://frontend.example.com"]
+
+
+def test_all_database_tables_compile_for_postgresql():
+    """Validate schema generation for PostgreSQL without requiring Supabase credentials."""
+    dialect = postgresql.dialect()
+    for table in Base.metadata.sorted_tables:
+        statement = str(CreateTable(table).compile(dialect=dialect))
+        assert f"CREATE TABLE {table.name}" in statement
 
 
 def test_scenario_1_20min_hostel_no_equipment():

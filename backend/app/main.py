@@ -1,6 +1,7 @@
 """FastAPI application entry point for FitMate AI."""
 
 from contextlib import asynccontextmanager
+import logging
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -12,6 +13,8 @@ from .database import SessionLocal, init_db
 from .models import UserProfile
 from .routers import auth, chat, completions, profiles, recommendations
 from .schemas import SAFETY_DISCLAIMER
+
+logger = logging.getLogger(__name__)
 
 
 def seed_demo_profile() -> None:
@@ -32,9 +35,14 @@ def seed_demo_profile() -> None:
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    """Initialize SQLite schema and demo seed data on startup."""
-    init_db()
-    seed_demo_profile()
+    """Initialize the configured database schema and demo seed data on startup."""
+    try:
+        init_db()
+        seed_demo_profile()
+    except Exception:  # noqa: BLE001
+        # Keep startup diagnostics useful without emitting a connection URL or secrets.
+        logger.error("Database initialization failed. Check database availability and configuration.")
+        raise RuntimeError("Database initialization failed.") from None
     yield
 
 

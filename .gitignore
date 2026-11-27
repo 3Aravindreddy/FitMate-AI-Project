@@ -26,3 +26,7 @@ frontend/dist/
 # Temporary generated files
 tmp/
 .pytest_cache/
+
+# University reference documents are intentionally kept local and not uploaded.
+/FitMate_AI_Document_01_Project_Design_and_Solution (1).docx
+/FitMate_AI_Document_04_Technical_Architecture_and_Technology_Stack.docx

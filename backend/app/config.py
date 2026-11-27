@@ -35,6 +35,27 @@ class Settings(BaseSettings):
         return [o.strip() for o in self.fitmate_cors_origins.split(",") if o.strip()]
 
     @property
+    def database_url(self) -> str:
+        """Return a SQLAlchemy URL using psycopg v3 for standard PostgreSQL URLs.
+
+        Local SQLite URLs are intentionally returned unchanged. Supabase commonly
+        supplies either ``postgres://`` or ``postgresql://``; SQLAlchemy's
+        explicit ``postgresql+psycopg://`` dialect selects the installed psycopg
+        v3 driver without changing credentials or logging the URL.
+        """
+        url = self.fitmate_database_url.strip()
+        if url.startswith("postgres://"):
+            return f"postgresql+psycopg://{url.removeprefix('postgres://')}"
+        if url.startswith("postgresql://"):
+            return f"postgresql+psycopg://{url.removeprefix('postgresql://')}"
+        return url
+
+    @property
+    def is_sqlite(self) -> bool:
+        """Whether the active database URL targets SQLite."""
+        return self.database_url.startswith("sqlite")
+
+    @property
     def has_external_ai(self) -> bool:
         """Whether external AI inference is enabled and configured with a key."""
         return bool(
