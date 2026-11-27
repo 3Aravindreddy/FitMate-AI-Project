@@ -1,0 +1,212 @@
+{
+  ".env.example": [
+    "docs/assets/code/_env_example--1.png"
+  ],
+  ".gitignore": [
+    "docs/assets/code/_gitignore--1.png"
+  ],
+  "backend/requirements.txt": [
+    "docs/assets/code/backend__requirements_txt--1.png"
+  ],
+  "backend/app/__init__.py": [
+    "docs/assets/code/backend__app____init___py--1.png"
+  ],
+  "backend/app/config.py": [
+    "docs/assets/code/backend__app__config_py--1.png"
+  ],
+  "backend/app/database.py": [
+    "docs/assets/code/backend__app__database_py--1.png",
+    "docs/assets/code/backend__app__database_py--2.png"
+  ],
+  "backend/app/main.py": [
+    "docs/assets/code/backend__app__main_py--1.png",
+    "docs/assets/code/backend__app__main_py--2.png"
+  ],
+  "backend/app/models.py": [
+    "docs/assets/code/backend__app__models_py--1.png",
+    "docs/assets/code/backend__app__models_py--2.png",
+    "docs/assets/code/backend__app__models_py--3.png"
+  ],
+  "backend/app/schemas.py": [
+    "docs/assets/code/backend__app__schemas_py--1.png",
+    "docs/assets/code/backend__app__schemas_py--2.png",
+    "docs/assets/code/backend__app__schemas_py--3.png",
+    "docs/assets/code/backend__app__schemas_py--4.png",
+    "docs/assets/code/backend__app__schemas_py--5.png"
+  ],
+  "backend/app/data/exercises.json": [
+    "docs/assets/code/backend__app__data__exercises_json--1.png",
+    "docs/assets/code/backend__app__data__exercises_json--2.png",
+    "docs/assets/code/backend__app__data__exercises_json--3.png",
+    "docs/assets/code/backend__app__data__exercises_json--4.png",
+    "docs/assets/code/backend__app__data__exercises_json--5.png",
+    "docs/assets/code/backend__app__data__exercises_json--6.png",
+    "docs/assets/code/backend__app__data__exercises_json--7.png",
+    "docs/assets/code/backend__app__data__exercises_json--8.png",
+    "docs/assets/code/backend__app__data__exercises_json--9.png",
+    "docs/assets/code/backend__app__data__exercises_json--10.png",
+    "docs/assets/code/backend__app__data__exercises_json--11.png"
+  ],
+  "backend/app/routers/auth.py": [
+    "docs/assets/code/backend__app__routers__auth_py--1.png",
+    "docs/assets/code/backend__app__routers__auth_py--2.png"
+  ],
+  "backend/app/routers/__init__.py": [
+    "docs/assets/code/backend__app__routers____init___py--1.png"
+  ],
+  "backend/app/routers/chat.py": [
+    "docs/assets/code/backend__app__routers__chat_py--1.png",
+    "docs/assets/code/backend__app__routers__chat_py--2.png"
+  ],
+  "backend/app/routers/completions.py": [
+    "docs/assets/code/backend__app__routers__completions_py--1.png",
+    "docs/assets/code/backend__app__routers__completions_py--2.png"
+  ],
+  "backend/app/routers/profiles.py": [
+    "docs/assets/code/backend__app__routers__profiles_py--1.png",
+    "docs/assets/code/backend__app__routers__profiles_py--2.png"
+  ],
+  "backend/app/routers/recommendations.py": [
+    "docs/assets/code/backend__app__routers__recommendations_py--1.png",
+    "docs/assets/code/backend__app__routers__recommendations_py--2.png",
+    "docs/assets/code/backend__app__routers__recommendations_py--3.png",
+    "docs/assets/code/backend__app__routers__recommendations_py--4.png"
+  ],
+  "backend/app/services/ai_adapter.py": [
+    "docs/assets/code/backend__app__services__ai_adapter_py--1.png",
+    "docs/assets/code/backend__app__services__ai_adapter_py--2.png",
+    "docs/assets/code/backend__app__services__ai_adapter_py--3.png",
+    "docs/assets/code/backend__app__services__ai_adapter_py--4.png"
+  ],
+  "backend/app/services/__init__.py": [
+    "docs/assets/code/backend__app__services____init___py--1.png"
+  ],
+  "backend/app/services/chatbot_service.py": [
+    "docs/assets/code/backend__app__services__chatbot_service_py--1.png",
+    "docs/assets/code/backend__app__services__chatbot_service_py--2.png",
+    "docs/assets/code/backend__app__services__chatbot_service_py--3.png",
+    "docs/assets/code/backend__app__services__chatbot_service_py--4.png"
+  ],
+  "backend/app/services/context_validator.py": [
+    "docs/assets/code/backend__app__services__context_validator_py--1.png"
+  ],
+  "backend/app/services/output_validator.py": [
+    "docs/assets/code/backend__app__services__output_validator_py--1.png",
+    "docs/assets/code/backend__app__services__output_validator_py--2.png"
+  ],
+  "backend/app/services/recommendation_engine.py": [
+    "docs/assets/code/backend__app__services__recommendation_engine_py--1.png",
+    "docs/assets/code/backend__app__services__recommendation_engine_py--2.png",
+    "docs/assets/code/backend__app__services__recommendation_engine_py--3.png"
+  ],
+  "backend/tests/test_fitmate_api.py": [
+    "docs/assets/code/backend__tests__test_fitmate_api_py--1.png",
+    "docs/assets/code/backend__tests__test_fitmate_api_py--2.png",
+    "docs/assets/code/backend__tests__test_fitmate_api_py--3.png",
+    "docs/assets/code/backend__tests__test_fitmate_api_py--4.png",
+    "docs/assets/code/backend__tests__test_fitmate_api_py--5.png",
+    "docs/assets/code/backend__tests__test_fitmate_api_py--6.png",
+    "docs/assets/code/backend__tests__test_fitmate_api_py--7.png"
+  ],
+  "frontend/index.html": [
+    "docs/assets/code/frontend__index_html--1.png"
+  ],
+  "frontend/package.json": [
+    "docs/assets/code/frontend__package_json--1.png"
+  ],
+  "frontend/vite.config.js": [
+    "docs/assets/code/frontend__vite_config_js--1.png"
+  ],
+  "frontend/src/main.jsx": [
+    "docs/assets/code/frontend__src__main_jsx--1.png"
+  ],
+  "frontend/src/App.jsx": [
+    "docs/assets/code/frontend__src__App_jsx--1.png",
+    "docs/assets/code/frontend__src__App_jsx--2.png",
+    "docs/assets/code/frontend__src__App_jsx--3.png",
+    "docs/assets/code/frontend__src__App_jsx--4.png"
+  ],
+  "frontend/src/index.css": [
+    "docs/assets/code/frontend__src__index_css--1.png",
+    "docs/assets/code/frontend__src__index_css--2.png"
+  ],
+  "frontend/src/api/client.js": [
+    "docs/assets/code/frontend__src__api__client_js--1.png"
+  ],
+  "frontend/src/context/AppContext.jsx": [
+    "docs/assets/code/frontend__src__context__AppContext_jsx--1.png"
+  ],
+  "frontend/src/pages/AuthPage.jsx": [
+    "docs/assets/code/frontend__src__pages__AuthPage_jsx--1.png",
+    "docs/assets/code/frontend__src__pages__AuthPage_jsx--2.png",
+    "docs/assets/code/frontend__src__pages__AuthPage_jsx--3.png",
+    "docs/assets/code/frontend__src__pages__AuthPage_jsx--4.png",
+    "docs/assets/code/frontend__src__pages__AuthPage_jsx--5.png"
+  ],
+  "frontend/src/components/ChatBotView.jsx": [
+    "docs/assets/code/frontend__src__components__ChatBotView_jsx--1.png",
+    "docs/assets/code/frontend__src__components__ChatBotView_jsx--2.png",
+    "docs/assets/code/frontend__src__components__ChatBotView_jsx--3.png",
+    "docs/assets/code/frontend__src__components__ChatBotView_jsx--4.png"
+  ],
+  "frontend/src/components/ContextForm.jsx": [
+    "docs/assets/code/frontend__src__components__ContextForm_jsx--1.png",
+    "docs/assets/code/frontend__src__components__ContextForm_jsx--2.png",
+    "docs/assets/code/frontend__src__components__ContextForm_jsx--3.png",
+    "docs/assets/code/frontend__src__components__ContextForm_jsx--4.png",
+    "docs/assets/code/frontend__src__components__ContextForm_jsx--5.png"
+  ],
+  "frontend/src/components/Dashboard.jsx": [
+    "docs/assets/code/frontend__src__components__Dashboard_jsx--1.png",
+    "docs/assets/code/frontend__src__components__Dashboard_jsx--2.png",
+    "docs/assets/code/frontend__src__components__Dashboard_jsx--3.png",
+    "docs/assets/code/frontend__src__components__Dashboard_jsx--4.png"
+  ],
+  "frontend/src/components/GymHero3D.jsx": [
+    "docs/assets/code/frontend__src__components__GymHero3D_jsx--1.png",
+    "docs/assets/code/frontend__src__components__GymHero3D_jsx--2.png"
+  ],
+  "frontend/src/components/HistoryView.jsx": [
+    "docs/assets/code/frontend__src__components__HistoryView_jsx--1.png",
+    "docs/assets/code/frontend__src__components__HistoryView_jsx--2.png"
+  ],
+  "frontend/src/components/Navbar.jsx": [
+    "docs/assets/code/frontend__src__components__Navbar_jsx--1.png",
+    "docs/assets/code/frontend__src__components__Navbar_jsx--2.png"
+  ],
+  "frontend/src/components/ProfileView.jsx": [
+    "docs/assets/code/frontend__src__components__ProfileView_jsx--1.png",
+    "docs/assets/code/frontend__src__components__ProfileView_jsx--2.png",
+    "docs/assets/code/frontend__src__components__ProfileView_jsx--3.png",
+    "docs/assets/code/frontend__src__components__ProfileView_jsx--4.png",
+    "docs/assets/code/frontend__src__components__ProfileView_jsx--5.png"
+  ],
+  "frontend/src/components/RecommendationView.jsx": [
+    "docs/assets/code/frontend__src__components__RecommendationView_jsx--1.png",
+    "docs/assets/code/frontend__src__components__RecommendationView_jsx--2.png",
+    "docs/assets/code/frontend__src__components__RecommendationView_jsx--3.png",
+    "docs/assets/code/frontend__src__components__RecommendationView_jsx--4.png",
+    "docs/assets/code/frontend__src__components__RecommendationView_jsx--5.png",
+    "docs/assets/code/frontend__src__components__RecommendationView_jsx--6.png",
+    "docs/assets/code/frontend__src__components__RecommendationView_jsx--7.png"
+  ],
+  "frontend/src/components/SafetyBanner.jsx": [
+    "docs/assets/code/frontend__src__components__SafetyBanner_jsx--1.png"
+  ],
+  "frontend/src/components/Sidebar.jsx": [
+    "docs/assets/code/frontend__src__components__Sidebar_jsx--1.png",
+    "docs/assets/code/frontend__src__components__Sidebar_jsx--2.png"
+  ],
+  "frontend/src/components/ThemeToggle.jsx": [
+    "docs/assets/code/frontend__src__components__ThemeToggle_jsx--1.png"
+  ],
+  "tools/generate_readme_assets.py": [
+    "docs/assets/code/tools__generate_readme_assets_py--1.png",
+    "docs/assets/code/tools__generate_readme_assets_py--2.png",
+    "docs/assets/code/tools__generate_readme_assets_py--3.png",
+    "docs/assets/code/tools__generate_readme_assets_py--4.png",
+    "docs/assets/code/tools__generate_readme_assets_py--5.png",
+    "docs/assets/code/tools__generate_readme_assets_py--6.png",
+    "docs/assets/code/tools__generate_readme_assets_py--7.png"
+  ]
+}

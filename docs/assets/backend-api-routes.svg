@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="470" viewBox="0 0 1300 470">
+  <style>.title{font:700 24px Segoe UI,Arial;fill:#f8fafc}.body{font:16px Consolas,monospace;fill:#dbeafe}.muted{font:14px Segoe UI,Arial;fill:#94a3b8}</style>
+  <rect width="100%" height="100%" fill="#0f172a" rx="18"/>
+  <rect x="0" y="0" width="100%" height="52" fill="#1e293b" rx="18"/>
+  <circle cx="26" cy="26" r="7" fill="#fb7185"/><circle cx="50" cy="26" r="7" fill="#fbbf24"/><circle cx="74" cy="26" r="7" fill="#4ade80"/>
+  <text x="105" y="33" class="title">FastAPI OpenAPI route index — HTTP 200</text>
+  <text x="58" y="84" class="body">/api/auth/login</text>
+<text x="58" y="114" class="body">/api/auth/signup</text>
+<text x="58" y="144" class="body">/api/chat</text>
+<text x="58" y="174" class="body">/api/chat/{user_id}</text>
+<text x="58" y="204" class="body">/api/completions</text>
+<text x="58" y="234" class="body">/api/completions/{user_id}</text>
+<text x="58" y="264" class="body">/api/health</text>
+<text x="58" y="294" class="body">/api/profiles</text>
+<text x="58" y="324" class="body">/api/profiles/{user_id}</text>
+<text x="58" y="354" class="body">/api/recommendations</text>
+<text x="58" y="384" class="body">/api/recommendations/latest/{user_id}</text>
+<text x="58" y="414" class="body">/api/recommendations/{recommendation_id}/modify</text>
+</svg>

@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #f0fdf4;
+    --bg-secondary: #ffffff;
+    --sidebar-bg: #052e16;
+    --text-primary: #052e16;
+    --text-secondary: #166534;
+    --accent: #16a34a;
+    --accent-light: #4ade80;
+    --card-bg: #ffffff;
+    --border: #bbf7d0;
+  }
+
+  .dark {
+    --bg-primary: #030712;
+    --bg-secondary: #0f172a;
+    --sidebar-bg: #020d06;
+    --text-primary: #f0fdf4;
+    --text-secondary: #86efac;
+    --accent: #22c55e;
+    --accent-light: #4ade80;
+    --card-bg: #0f1f0f;
+    --border: #14532d;
+  }
+
+  * {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+}
+
+/* 3D Gym animation keyframes */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-18px) rotate(2deg); }
+  66% { transform: translateY(-8px) rotate(-1deg); }
+}
+@keyframes spin-slow {
+  from { transform: rotateY(0deg) rotateX(10deg); }
+  to { transform: rotateY(360deg) rotateX(10deg); }
+}
+@keyframes pulse-ring {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+.animate-float { animation: float 5s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 12s linear infinite; }
+.animate-pulse-ring { animation: pulse-ring 2.5s ease-in-out infinite; }
+.animate-slide-up { animation: slide-up 0.5s ease-out forwards; }
+
+.shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(74,222,128,0.1) 50%, transparent 100%);
+  background-size: 400px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Sidebar gradient */
+.sidebar-gradient {
+  background: linear-gradient(180deg, #052e16 0%, #064e3b 50%, #052e16 100%);
+}

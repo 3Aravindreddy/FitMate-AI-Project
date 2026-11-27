@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="410" viewBox="0 0 1300 410">
+  <style>.title{font:700 24px Segoe UI,Arial;fill:#f8fafc}.body{font:16px Consolas,monospace;fill:#dbeafe}.muted{font:14px Segoe UI,Arial;fill:#94a3b8}</style>
+  <rect width="100%" height="100%" fill="#0f172a" rx="18"/>
+  <rect x="0" y="0" width="100%" height="52" fill="#1e293b" rx="18"/>
+  <circle cx="26" cy="26" r="7" fill="#fb7185"/><circle cx="50" cy="26" r="7" fill="#fbbf24"/><circle cx="74" cy="26" r="7" fill="#4ade80"/>
+  <text x="105" y="33" class="title">FitMate AI request flow</text>
+  <text x="58" y="84" class="body">Browser / React interface  (http://127.0.0.1:5173)</text>
+<text x="58" y="114" class="body">          │  fetch(&#x27;/api/...&#x27;)</text>
+<text x="58" y="144" class="body">          ▼</text>
+<text x="58" y="174" class="body">Vite development proxy  →  FastAPI server  (http://127.0.0.1:8000)</text>
+<text x="58" y="204" class="body">          │  profile, daily context and recent workout are validated</text>
+<text x="58" y="234" class="body">          ▼</text>
+<text x="58" y="264" class="body">Gemini model (server-side key only)  →  validated plan or scoped coach response</text>
+<text x="58" y="294" class="body">          │</text>
+<text x="58" y="324" class="body">          ▼</text>
+<text x="58" y="354" class="body">SQLite stores profiles, contexts, recommendations, chat and completions</text>
+</svg>

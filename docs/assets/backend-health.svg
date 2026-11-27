@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="380" viewBox="0 0 1300 380">
+  <style>.title{font:700 24px Segoe UI,Arial;fill:#f8fafc}.body{font:16px Consolas,monospace;fill:#dbeafe}.muted{font:14px Segoe UI,Arial;fill:#94a3b8}</style>
+  <rect width="100%" height="100%" fill="#0f172a" rx="18"/>
+  <rect x="0" y="0" width="100%" height="52" fill="#1e293b" rx="18"/>
+  <circle cx="26" cy="26" r="7" fill="#fb7185"/><circle cx="50" cy="26" r="7" fill="#fbbf24"/><circle cx="74" cy="26" r="7" fill="#4ade80"/>
+  <text x="105" y="33" class="title">GET /api/health — HTTP 200</text>
+  <text x="58" y="84" class="body">{</text>
+<text x="58" y="114" class="body">  &quot;status&quot;: &quot;ok&quot;,</text>
+<text x="58" y="144" class="body">  &quot;app&quot;: &quot;FitMate AI&quot;,</text>
+<text x="58" y="174" class="body">  &quot;version&quot;: &quot;1.0.0&quot;,</text>
+<text x="58" y="204" class="body">  &quot;ai_mode&quot;: &quot;hybrid_ai&quot;,</text>
+<text x="58" y="234" class="body">  &quot;ai_provider&quot;: &quot;gemini&quot;,</text>
+<text x="58" y="264" class="body">  &quot;ai_model&quot;: &quot;gemini-3.5-flash-lite&quot;,</text>
+<text x="58" y="294" class="body">  &quot;safety_disclaimer&quot;: &quot;General wellness guidance only \u2014 not medical advice. Stop immediately if you feel sharp pain, dizziness, or unusual discomfort, and consult a qualified professional.&quot;</text>
+<text x="58" y="324" class="body">}</text>
+</svg>

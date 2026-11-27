@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="184" viewBox="0 0 1400 184"><rect width="1400" height="184" fill="#0f172a"/>
+<g font-family="Consolas, monospace" font-size="13px">
+<text x="54" y="13"  fill="#959077" text-anchor="end">1</text><text x="72" y="13" xml:space="preserve"><tspan fill="#f8f8f2">fastapi&gt;=0.115.0,&lt;1.0.0</tspan></text>
+<text x="54" y="31" text-anchor="end"  fill="#959077">2</text><text x="72" y="31" xml:space="preserve"><tspan fill="#f8f8f2">uvicorn[standard]&gt;=0.30.0,&lt;1.0.0</tspan></text>
+<text x="54" y="49" text-anchor="end"  fill="#959077">3</text><text x="72" y="49" xml:space="preserve"><tspan fill="#f8f8f2">pydantic&gt;=2.7.0,&lt;3.0.0</tspan></text>
+<text x="54" y="67" text-anchor="end"  fill="#959077">4</text><text x="72" y="67" xml:space="preserve"><tspan fill="#f8f8f2">pydantic-settings&gt;=2.3.0,&lt;3.0.0</tspan></text>
+<text x="54" y="85" text-anchor="end"  fill="#959077">5</text><text x="72" y="85" xml:space="preserve"><tspan fill="#f8f8f2">sqlalchemy&gt;=2.0.30,&lt;3.0.0</tspan></text>
+<text x="54" y="103" text-anchor="end"  fill="#959077">6</text><text x="72" y="103" xml:space="preserve"><tspan fill="#f8f8f2">httpx&gt;=0.27.0,&lt;1.0.0</tspan></text>
+<text x="54" y="121" text-anchor="end"  fill="#959077">7</text><text x="72" y="121" xml:space="preserve"><tspan fill="#f8f8f2">python-dotenv&gt;=1.0.1,&lt;2.0.0</tspan></text>
+<text x="54" y="139" text-anchor="end"  fill="#959077">8</text><text x="72" y="139" xml:space="preserve"><tspan fill="#f8f8f2">pytest&gt;=8.2.0,&lt;9.0.0</tspan></text>
+<text x="54" y="157" text-anchor="end"  fill="#959077">9</text><text x="72" y="157" xml:space="preserve"><tspan fill="#f8f8f2"></tspan></text></g></svg>

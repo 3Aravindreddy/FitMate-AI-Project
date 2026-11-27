@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FitMate AI Visual Documentation</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e2e8f0; color: #0f172a; font-family: Arial, sans-serif; }
+  .cover, .page { width: min(1120px, calc(100% - 32px)); margin: 20px auto; padding: 32px; background: white; border-radius: 12px; box-shadow: 0 8px 24px rgba(15, 23, 42, .12); }
+  .cover { min-height: 560px; display: flex; flex-direction: column; justify-content: center; }
+  h1 { margin: 0 0 18px; font-size: 38px; color: #000; }
+  h2 { margin: 0 0 18px; font-size: 19px; color: #000; word-break: break-word; }
+  p { max-width: 850px; font-size: 18px; line-height: 1.6; }
+  dl { max-width: 900px; border-top: 1px solid #cbd5e1; }
+  dt { margin-top: 14px; font-weight: 700; }
+  dd { margin: 4px 0 0; line-height: 1.45; }
+  img { display: block; width: 100%; height: auto; border: 1px solid #cbd5e1; }
+  .code { image-rendering: auto; }
+  @media print {
+    body { background: white; }
+    .cover, .page { width: auto; margin: 0; padding: 0; border-radius: 0; box-shadow: none; break-after: page; page-break-after: always; }
+    .cover { min-height: auto; padding-top: 30mm; }
+    h2 { font-size: 15pt; margin-bottom: 7mm; }
+    p { font-size: 12pt; }
+    img { max-height: 175mm; object-fit: contain; object-position: left top; }
+  }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <h1>FitMate AI Visual Documentation</h1>
+  <p>This document explains the frontend, backend, API connection, and every maintained source file in the project. Each code page below is a PNG screenshot, so this guide can be opened directly in any web browser or printed as a PDF.</p>
+  <dl>
+    <dt>Frontend</dt><dd>React and Vite at http://127.0.0.1:5173</dd>
+    <dt>Backend</dt><dd>FastAPI at http://127.0.0.1:8000</dd>
+    <dt>API documentation</dt><dd>http://127.0.0.1:8000/docs</dd>
+    <dt>AI security</dt><dd>The Gemini API key remains on the backend and is never exposed to the browser.</dd>
+  </dl>
+</section>
+
+<section class="page">
+  <h2>FitMate AI Frontend</h2>
+  <img class="wide" src="assets/frontend-login.png" alt="FitMate AI Frontend" />
+</section>
+<section class="page">
+  <h2>FitMate AI Connection Flow</h2>
+  <img class="wide" src="assets/connection-flow.png" alt="FitMate AI Connection Flow" />
+</section>
+<section class="page">
+  <h2>Backend Health API</h2>
+  <img class="wide" src="assets/backend-health.png" alt="Backend Health API" />
+</section>
+<section class="page">
+  <h2>FastAPI Interactive API Documentation</h2>
+  <img class="wide" src="assets/backend-api-docs.png" alt="FastAPI Interactive API Documentation" />
+</section>
+<section class="page">
+  <h2>Backend API Route Index</h2>
+  <img class="wide" src="assets/backend-api-routes.png" alt="Backend API Route Index" />
+</section>
+<section class="page">
+  <h2>.env.example - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/_env_example--1.png" alt=".env.example - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>.gitignore - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/_gitignore--1.png" alt=".gitignore - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/requirements.txt - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__requirements_txt--1.png" alt="backend/requirements.txt - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/__init__.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app____init___py--1.png" alt="backend/app/__init__.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/config.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__config_py--1.png" alt="backend/app/config.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/database.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__database_py--1.png" alt="backend/app/database.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/database.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__database_py--2.png" alt="backend/app/database.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/main.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__main_py--1.png" alt="backend/app/main.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/main.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__main_py--2.png" alt="backend/app/main.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/models.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__models_py--1.png" alt="backend/app/models.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/models.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__models_py--2.png" alt="backend/app/models.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/models.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__app__models_py--3.png" alt="backend/app/models.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/app/schemas.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__schemas_py--1.png" alt="backend/app/schemas.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/schemas.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__schemas_py--2.png" alt="backend/app/schemas.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/schemas.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__app__schemas_py--3.png" alt="backend/app/schemas.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/app/schemas.py - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/backend__app__schemas_py--4.png" alt="backend/app/schemas.py - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>backend/app/schemas.py - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/backend__app__schemas_py--5.png" alt="backend/app/schemas.py - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--1.png" alt="backend/app/data/exercises.json - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--2.png" alt="backend/app/data/exercises.json - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--3.png" alt="backend/app/data/exercises.json - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--4.png" alt="backend/app/data/exercises.json - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--5.png" alt="backend/app/data/exercises.json - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 6</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--6.png" alt="backend/app/data/exercises.json - Code Screenshot 6" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 7</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--7.png" alt="backend/app/data/exercises.json - Code Screenshot 7" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 8</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--8.png" alt="backend/app/data/exercises.json - Code Screenshot 8" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 9</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--9.png" alt="backend/app/data/exercises.json - Code Screenshot 9" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 10</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--10.png" alt="backend/app/data/exercises.json - Code Screenshot 10" />
+</section>
+<section class="page">
+  <h2>backend/app/data/exercises.json - Code Screenshot 11</h2>
+  <img class="code" src="assets/code/backend__app__data__exercises_json--11.png" alt="backend/app/data/exercises.json - Code Screenshot 11" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/auth.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__routers__auth_py--1.png" alt="backend/app/routers/auth.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/auth.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__routers__auth_py--2.png" alt="backend/app/routers/auth.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/__init__.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__routers____init___py--1.png" alt="backend/app/routers/__init__.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/chat.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__routers__chat_py--1.png" alt="backend/app/routers/chat.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/chat.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__routers__chat_py--2.png" alt="backend/app/routers/chat.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/completions.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__routers__completions_py--1.png" alt="backend/app/routers/completions.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/completions.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__routers__completions_py--2.png" alt="backend/app/routers/completions.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/profiles.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__routers__profiles_py--1.png" alt="backend/app/routers/profiles.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/profiles.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__routers__profiles_py--2.png" alt="backend/app/routers/profiles.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/recommendations.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__routers__recommendations_py--1.png" alt="backend/app/routers/recommendations.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/recommendations.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__routers__recommendations_py--2.png" alt="backend/app/routers/recommendations.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/recommendations.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__app__routers__recommendations_py--3.png" alt="backend/app/routers/recommendations.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/app/routers/recommendations.py - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/backend__app__routers__recommendations_py--4.png" alt="backend/app/routers/recommendations.py - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>backend/app/services/ai_adapter.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__services__ai_adapter_py--1.png" alt="backend/app/services/ai_adapter.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/services/ai_adapter.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__services__ai_adapter_py--2.png" alt="backend/app/services/ai_adapter.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/services/ai_adapter.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__app__services__ai_adapter_py--3.png" alt="backend/app/services/ai_adapter.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/app/services/ai_adapter.py - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/backend__app__services__ai_adapter_py--4.png" alt="backend/app/services/ai_adapter.py - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>backend/app/services/__init__.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__services____init___py--1.png" alt="backend/app/services/__init__.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/services/chatbot_service.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__services__chatbot_service_py--1.png" alt="backend/app/services/chatbot_service.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/services/chatbot_service.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__services__chatbot_service_py--2.png" alt="backend/app/services/chatbot_service.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/services/chatbot_service.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__app__services__chatbot_service_py--3.png" alt="backend/app/services/chatbot_service.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/app/services/chatbot_service.py - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/backend__app__services__chatbot_service_py--4.png" alt="backend/app/services/chatbot_service.py - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>backend/app/services/context_validator.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__services__context_validator_py--1.png" alt="backend/app/services/context_validator.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/services/output_validator.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__services__output_validator_py--1.png" alt="backend/app/services/output_validator.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/services/output_validator.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__services__output_validator_py--2.png" alt="backend/app/services/output_validator.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/services/recommendation_engine.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__app__services__recommendation_engine_py--1.png" alt="backend/app/services/recommendation_engine.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/app/services/recommendation_engine.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__app__services__recommendation_engine_py--2.png" alt="backend/app/services/recommendation_engine.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/app/services/recommendation_engine.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__app__services__recommendation_engine_py--3.png" alt="backend/app/services/recommendation_engine.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/tests/test_fitmate_api.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/backend__tests__test_fitmate_api_py--1.png" alt="backend/tests/test_fitmate_api.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>backend/tests/test_fitmate_api.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/backend__tests__test_fitmate_api_py--2.png" alt="backend/tests/test_fitmate_api.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>backend/tests/test_fitmate_api.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/backend__tests__test_fitmate_api_py--3.png" alt="backend/tests/test_fitmate_api.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>backend/tests/test_fitmate_api.py - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/backend__tests__test_fitmate_api_py--4.png" alt="backend/tests/test_fitmate_api.py - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>backend/tests/test_fitmate_api.py - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/backend__tests__test_fitmate_api_py--5.png" alt="backend/tests/test_fitmate_api.py - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>backend/tests/test_fitmate_api.py - Code Screenshot 6</h2>
+  <img class="code" src="assets/code/backend__tests__test_fitmate_api_py--6.png" alt="backend/tests/test_fitmate_api.py - Code Screenshot 6" />
+</section>
+<section class="page">
+  <h2>backend/tests/test_fitmate_api.py - Code Screenshot 7</h2>
+  <img class="code" src="assets/code/backend__tests__test_fitmate_api_py--7.png" alt="backend/tests/test_fitmate_api.py - Code Screenshot 7" />
+</section>
+<section class="page">
+  <h2>frontend/index.html - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__index_html--1.png" alt="frontend/index.html - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/package.json - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__package_json--1.png" alt="frontend/package.json - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/vite.config.js - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__vite_config_js--1.png" alt="frontend/vite.config.js - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/main.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__main_jsx--1.png" alt="frontend/src/main.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/App.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__App_jsx--1.png" alt="frontend/src/App.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/App.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__App_jsx--2.png" alt="frontend/src/App.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/App.jsx - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/frontend__src__App_jsx--3.png" alt="frontend/src/App.jsx - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>frontend/src/App.jsx - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/frontend__src__App_jsx--4.png" alt="frontend/src/App.jsx - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>frontend/src/index.css - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__index_css--1.png" alt="frontend/src/index.css - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/index.css - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__index_css--2.png" alt="frontend/src/index.css - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/api/client.js - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__api__client_js--1.png" alt="frontend/src/api/client.js - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/context/AppContext.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__context__AppContext_jsx--1.png" alt="frontend/src/context/AppContext.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/pages/AuthPage.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__pages__AuthPage_jsx--1.png" alt="frontend/src/pages/AuthPage.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/pages/AuthPage.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__pages__AuthPage_jsx--2.png" alt="frontend/src/pages/AuthPage.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/pages/AuthPage.jsx - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/frontend__src__pages__AuthPage_jsx--3.png" alt="frontend/src/pages/AuthPage.jsx - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>frontend/src/pages/AuthPage.jsx - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/frontend__src__pages__AuthPage_jsx--4.png" alt="frontend/src/pages/AuthPage.jsx - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>frontend/src/pages/AuthPage.jsx - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/frontend__src__pages__AuthPage_jsx--5.png" alt="frontend/src/pages/AuthPage.jsx - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ChatBotView.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__ChatBotView_jsx--1.png" alt="frontend/src/components/ChatBotView.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ChatBotView.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__ChatBotView_jsx--2.png" alt="frontend/src/components/ChatBotView.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ChatBotView.jsx - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/frontend__src__components__ChatBotView_jsx--3.png" alt="frontend/src/components/ChatBotView.jsx - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ChatBotView.jsx - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/frontend__src__components__ChatBotView_jsx--4.png" alt="frontend/src/components/ChatBotView.jsx - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ContextForm.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__ContextForm_jsx--1.png" alt="frontend/src/components/ContextForm.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ContextForm.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__ContextForm_jsx--2.png" alt="frontend/src/components/ContextForm.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ContextForm.jsx - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/frontend__src__components__ContextForm_jsx--3.png" alt="frontend/src/components/ContextForm.jsx - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ContextForm.jsx - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/frontend__src__components__ContextForm_jsx--4.png" alt="frontend/src/components/ContextForm.jsx - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ContextForm.jsx - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/frontend__src__components__ContextForm_jsx--5.png" alt="frontend/src/components/ContextForm.jsx - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Dashboard.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__Dashboard_jsx--1.png" alt="frontend/src/components/Dashboard.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Dashboard.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__Dashboard_jsx--2.png" alt="frontend/src/components/Dashboard.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Dashboard.jsx - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/frontend__src__components__Dashboard_jsx--3.png" alt="frontend/src/components/Dashboard.jsx - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Dashboard.jsx - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/frontend__src__components__Dashboard_jsx--4.png" alt="frontend/src/components/Dashboard.jsx - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/GymHero3D.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__GymHero3D_jsx--1.png" alt="frontend/src/components/GymHero3D.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/GymHero3D.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__GymHero3D_jsx--2.png" alt="frontend/src/components/GymHero3D.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/HistoryView.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__HistoryView_jsx--1.png" alt="frontend/src/components/HistoryView.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/HistoryView.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__HistoryView_jsx--2.png" alt="frontend/src/components/HistoryView.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Navbar.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__Navbar_jsx--1.png" alt="frontend/src/components/Navbar.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Navbar.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__Navbar_jsx--2.png" alt="frontend/src/components/Navbar.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ProfileView.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__ProfileView_jsx--1.png" alt="frontend/src/components/ProfileView.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ProfileView.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__ProfileView_jsx--2.png" alt="frontend/src/components/ProfileView.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ProfileView.jsx - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/frontend__src__components__ProfileView_jsx--3.png" alt="frontend/src/components/ProfileView.jsx - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ProfileView.jsx - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/frontend__src__components__ProfileView_jsx--4.png" alt="frontend/src/components/ProfileView.jsx - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ProfileView.jsx - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/frontend__src__components__ProfileView_jsx--5.png" alt="frontend/src/components/ProfileView.jsx - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/RecommendationView.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__RecommendationView_jsx--1.png" alt="frontend/src/components/RecommendationView.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/RecommendationView.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__RecommendationView_jsx--2.png" alt="frontend/src/components/RecommendationView.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/RecommendationView.jsx - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/frontend__src__components__RecommendationView_jsx--3.png" alt="frontend/src/components/RecommendationView.jsx - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/RecommendationView.jsx - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/frontend__src__components__RecommendationView_jsx--4.png" alt="frontend/src/components/RecommendationView.jsx - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/RecommendationView.jsx - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/frontend__src__components__RecommendationView_jsx--5.png" alt="frontend/src/components/RecommendationView.jsx - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/RecommendationView.jsx - Code Screenshot 6</h2>
+  <img class="code" src="assets/code/frontend__src__components__RecommendationView_jsx--6.png" alt="frontend/src/components/RecommendationView.jsx - Code Screenshot 6" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/RecommendationView.jsx - Code Screenshot 7</h2>
+  <img class="code" src="assets/code/frontend__src__components__RecommendationView_jsx--7.png" alt="frontend/src/components/RecommendationView.jsx - Code Screenshot 7" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/SafetyBanner.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__SafetyBanner_jsx--1.png" alt="frontend/src/components/SafetyBanner.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Sidebar.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__Sidebar_jsx--1.png" alt="frontend/src/components/Sidebar.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/Sidebar.jsx - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/frontend__src__components__Sidebar_jsx--2.png" alt="frontend/src/components/Sidebar.jsx - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>frontend/src/components/ThemeToggle.jsx - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/frontend__src__components__ThemeToggle_jsx--1.png" alt="frontend/src/components/ThemeToggle.jsx - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>tools/generate_readme_assets.py - Code Screenshot 1</h2>
+  <img class="code" src="assets/code/tools__generate_readme_assets_py--1.png" alt="tools/generate_readme_assets.py - Code Screenshot 1" />
+</section>
+<section class="page">
+  <h2>tools/generate_readme_assets.py - Code Screenshot 2</h2>
+  <img class="code" src="assets/code/tools__generate_readme_assets_py--2.png" alt="tools/generate_readme_assets.py - Code Screenshot 2" />
+</section>
+<section class="page">
+  <h2>tools/generate_readme_assets.py - Code Screenshot 3</h2>
+  <img class="code" src="assets/code/tools__generate_readme_assets_py--3.png" alt="tools/generate_readme_assets.py - Code Screenshot 3" />
+</section>
+<section class="page">
+  <h2>tools/generate_readme_assets.py - Code Screenshot 4</h2>
+  <img class="code" src="assets/code/tools__generate_readme_assets_py--4.png" alt="tools/generate_readme_assets.py - Code Screenshot 4" />
+</section>
+<section class="page">
+  <h2>tools/generate_readme_assets.py - Code Screenshot 5</h2>
+  <img class="code" src="assets/code/tools__generate_readme_assets_py--5.png" alt="tools/generate_readme_assets.py - Code Screenshot 5" />
+</section>
+<section class="page">
+  <h2>tools/generate_readme_assets.py - Code Screenshot 6</h2>
+  <img class="code" src="assets/code/tools__generate_readme_assets_py--6.png" alt="tools/generate_readme_assets.py - Code Screenshot 6" />
+</section>
+<section class="page">
+  <h2>tools/generate_readme_assets.py - Code Screenshot 7</h2>
+  <img class="code" src="assets/code/tools__generate_readme_assets_py--7.png" alt="tools/generate_readme_assets.py - Code Screenshot 7" />
+</section>
+</body>
+</html>
